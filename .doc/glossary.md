@@ -23,7 +23,7 @@
 |---|---|---|---|
 | Name | The display name a customer types; it is their identity | `name`, or `customerName` outside the customer entity | username, nickname |
 | Address | Where a customer wants orders delivered; given at sign-up and copied to each order | `address` | location |
-| Role | Which side of the app is in use: `customer` or `restaurant` | `role` | mode, user type |
+| Role | Which side of the app is in use: `customer` or `restaurant`; fixed once chosen | `role` | mode, user type |
 | Customer view | The screens for browsing, ordering, and following orders | — | user view |
 | Restaurant view | The screen where a restaurant handles its waiting orders | — | admin, dashboard |
 | Waiting order | An order in `settled` or `accepted` | — | open order, pending order |

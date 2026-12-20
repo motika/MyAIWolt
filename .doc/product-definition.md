@@ -23,8 +23,8 @@ view. The MVP covers the path from browsing to an order being ready or declined.
 
 ## Product Scope
 - In scope:
-  - **Role choice:** on first load, choose customer or restaurant. The role can be switched
-    later.
+  - **Role choice:** on first load, choose customer or restaurant. The choice is permanent in
+    that browser.
   - **Customer sign-up:** enter a name. A name not seen before also requires an address; a
     known name continues as that customer.
   - **Restaurant entry:** pick one of the predefined restaurants from a list.
@@ -38,6 +38,7 @@ view. The MVP covers the path from browsing to an order being ready or declined.
   - Wolter (courier) view, delivery tracking, and any status after `ready`
   - Payment
   - Authentication, passwords, and access control
+  - Switching between the customer and restaurant roles
   - Editing an address after sign-up
   - Order notes, and editing or cancelling an order after it is placed
   - Adding or editing restaurants and menus in the app
@@ -88,8 +89,8 @@ Each criterion must be provable by a test.
   opens the restaurant list without asking for an address and shows that customer's orders.
 - AC06 — Remembered identity: after a reload, the chosen role and customer or restaurant
   are still active.
-- AC07 — Switching: a user can switch between the customer and restaurant roles without
-  clearing browser data.
+- AC07 — Fixed role: once a role is chosen, the app offers no way to switch it, and opening
+  a URL of the other role's view returns to the current role's view.
 
 **Customer view**
 - AC08 — Restaurant list: on a fresh install, the list shows exactly 10 restaurants.

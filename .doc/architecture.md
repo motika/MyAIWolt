@@ -25,6 +25,8 @@ validation lives in one path and a missed event is recovered by fetching again.
 - Mobile-first: base styles target a 375px screen, and larger layouts are added with
   breakpoints.
 - `localStorage` holds only the role and the selected customer name or restaurant id.
+- The role is set once and never changed by the app. Routes of the other role redirect to the
+  current role's view. Only clearing browser data resets it.
 - The cart is kept in memory, so a reload empties it.
 - The client shows a running total, but the server's total is the one that counts.
 - All REST and socket calls go through one API layer; components do not call them directly.
